@@ -1,0 +1,32 @@
+[
+  {
+    "profile": "smoke",
+    "identity": "fb56a455d0858e71b6f32aed93e65942ac0a210cea62fd2cada2f7e64d4e8fe6",
+    "score_sets": 8,
+    "policy_blocks": 32,
+    "contrasts": 11,
+    "mean_gain": 0.0,
+    "time_ratio": 1.076419922203695,
+    "verdict": null
+  },
+  {
+    "profile": "pilot",
+    "identity": "b59708e3c59b8d830ec443612655ace8f591812ae4df13f865ce5cf2632bc044",
+    "score_sets": 8,
+    "policy_blocks": 512,
+    "contrasts": 11,
+    "mean_gain": 0.028280716049078336,
+    "time_ratio": 0.8098372007807636,
+    "verdict": null
+  },
+  {
+    "profile": "confirm",
+    "identity": "79b294873f6c56aa466fe7878589fb6a3e6f769e17267336ba2d6a0b09017a44",
+    "score_sets": 40,
+    "policy_blocks": 5120,
+    "contrasts": 11,
+    "mean_gain": -0.005428392172168816,
+    "time_ratio": 1.007056627688867,
+    "verdict": "adverse mean effect"
+  }
+]

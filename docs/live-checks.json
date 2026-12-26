@@ -1,0 +1,323 @@
+{
+  "browsers": {
+    "chrome": {
+      "browser": "159.0.8154.113",
+      "html_sha256": "1826113a2fe5452445e5fadb900f177a31e3aff479ed5508fdbdd07585d8ab19",
+      "local": {
+        "equal_final": [
+          4.4608508829675495,
+          4.638832000403175,
+          4.324034860699312
+        ],
+        "errors": [],
+        "exported_int8": true,
+        "independently_replayed": true,
+        "initial": [
+          8.000581469796575,
+          7.990555555745733,
+          7.995633877599205
+        ],
+        "kind": "torch",
+        "paired_blocks": 8,
+        "paired_final": [
+          4.479808542076856,
+          4.617854355093823,
+          4.359717419863459
+        ],
+        "pause_at": 8,
+        "reload_verified": true,
+        "schemes": [
+          "http"
+        ],
+        "source": "real",
+        "trace_and_csv": true,
+        "widths": [
+          1366,
+          768,
+          390
+        ]
+      },
+      "offline": {
+        "equal_final": [
+          4.526861431590073,
+          4.720740505071994,
+          4.470376591503035
+        ],
+        "errors": [],
+        "exported_int8": false,
+        "independently_replayed": true,
+        "initial": [
+          7.997461488310404,
+          7.992962068538441,
+          8.008915382709093
+        ],
+        "kind": "worker",
+        "paired_blocks": 8,
+        "paired_final": [
+          4.476922550633964,
+          4.849065835655358,
+          4.451071535381691
+        ],
+        "pause_at": 8,
+        "reload_verified": false,
+        "schemes": [
+          "blob",
+          "file"
+        ],
+        "source": "fixture",
+        "trace_and_csv": true,
+        "widths": [
+          1366,
+          768,
+          390
+        ]
+      }
+    },
+    "edge": {
+      "browser": "159.0.4402.78",
+      "html_sha256": "1826113a2fe5452445e5fadb900f177a31e3aff479ed5508fdbdd07585d8ab19",
+      "local": {
+        "equal_final": [
+          4.4608508829675495,
+          4.638832000403175,
+          4.324034860699312
+        ],
+        "errors": [],
+        "exported_int8": true,
+        "independently_replayed": true,
+        "initial": [
+          8.000581469796575,
+          7.990555555745733,
+          7.995633877599205
+        ],
+        "kind": "torch",
+        "paired_blocks": 8,
+        "paired_final": [
+          4.479808542076856,
+          4.617854355093823,
+          4.359717419863459
+        ],
+        "pause_at": 8,
+        "reload_verified": true,
+        "schemes": [
+          "http"
+        ],
+        "source": "real",
+        "trace_and_csv": true,
+        "widths": [
+          1366,
+          768,
+          390
+        ]
+      },
+      "offline": {
+        "equal_final": [
+          4.526861431590073,
+          4.720740505071994,
+          4.470376591503035
+        ],
+        "errors": [],
+        "exported_int8": false,
+        "independently_replayed": true,
+        "initial": [
+          7.997461488310404,
+          7.992962068538441,
+          8.008915382709093
+        ],
+        "kind": "worker",
+        "paired_blocks": 8,
+        "paired_final": [
+          4.476922550633964,
+          4.849065835655358,
+          4.451071535381691
+        ],
+        "pause_at": 8,
+        "reload_verified": false,
+        "schemes": [
+          "blob",
+          "file"
+        ],
+        "source": "fixture",
+        "trace_and_csv": true,
+        "widths": [
+          1366,
+          768,
+          390
+        ]
+      }
+    }
+  },
+  "html_sha256": "1826113a2fe5452445e5fadb900f177a31e3aff479ed5508fdbdd07585d8ab19",
+  "paired": {
+    "blocks": 160,
+    "bytes_per_arm": 1310720,
+    "compute": {
+      "cpu": 341.734375,
+      "peak": 422891520,
+      "wall": 193.0207971999771
+    },
+    "decisions": {
+      "arms": {
+        "B": {
+          "draws": [
+            55,
+            49,
+            56
+          ],
+          "final_probe": [
+            2.9350275940655624,
+            2.9108644631439526,
+            2.8224227667230464
+          ],
+          "macro_bpb": 2.889438274644187,
+          "replayed": 0
+        },
+        "G": {
+          "draws": [
+            77,
+            40,
+            43
+          ],
+          "final_probe": [
+            2.811197724966974,
+            2.950457435883505,
+            2.796483331752742
+          ],
+          "macro_bpb": 2.85271283086774,
+          "replayed": 1256
+        }
+      },
+      "blocks": 160,
+      "bytes_per_model": 1310720,
+      "engine": "torch",
+      "pack": "real",
+      "policy_blocks": 320,
+      "profile": "live",
+      "seed": 19
+    },
+    "events": "1eb04287546dab8a11a6f6a67aa9fdf43e85519bae9be3f2f37e62dcd1c27631",
+    "final_probe": [
+      2.811197724966974,
+      2.950457435883505,
+      2.796483331752742
+    ],
+    "identity": "10e557e5b1a301751fd4828b9ba77b0ea3887905762cafb2d06ed321fac3e335",
+    "initial_probe": [
+      8.000581469796575,
+      7.990555555745733,
+      7.995633877599205
+    ],
+    "reference": "d4615d143a230c62a83a51979940288bdd8716b6b1000df3dd3cb80f10d4ebdc",
+    "source_counts": {
+      "oer": 77,
+      "pdr": 43,
+      "pep": 40
+    },
+    "tensor": "1d9d9484bab5a80d5a377d7cc0b0ab37a5c2b626f1347ce559b13a32d85b8d36"
+  },
+  "pilot_prefix": {
+    "B": {
+      "blocks": 64,
+      "events": "878c55f22add6c7fe8de9c466703e2d31d05148abc9c7a7cd8bba9d25d9a3f78",
+      "tensor": "98de47731a5f465491c35e9effc0d19a9c55888695870ece8c54ff6204e0c584"
+    },
+    "G": {
+      "blocks": 64,
+      "events": "2c979b94be84592ed87b52a55588caf1069b4c783ba1ad517eea481eb7539ccf",
+      "tensor": "97decd4d366d81563d4d2d9ab73fac4639945ed053fc8d0d822eefd5014d5a56"
+    }
+  },
+  "schema": "commons.live-checks/1",
+  "solo": {
+    "blocks": 64,
+    "bytes_per_arm": 524288,
+    "compute": {
+      "cpu": 48.578125,
+      "peak": 418824192,
+      "wall": 26.62025259999791
+    },
+    "decisions": {
+      "arms": {
+        "G": {
+          "draws": [
+            23,
+            24,
+            17
+          ],
+          "final_probe": [
+            3.3578060641390857,
+            3.385450193476386,
+            3.1331347452329976
+          ],
+          "macro_bpb": 3.2921303342828234,
+          "replayed": 488
+        }
+      },
+      "blocks": 64,
+      "bytes_per_model": 524288,
+      "engine": "torch",
+      "pack": "real",
+      "policy_blocks": 64,
+      "profile": "live",
+      "seed": 19
+    },
+    "events": "2c979b94be84592ed87b52a55588caf1069b4c783ba1ad517eea481eb7539ccf",
+    "final_probe": [
+      3.3578060641390857,
+      3.385450193476386,
+      3.1331347452329976
+    ],
+    "identity": "97cc29a0df05a351a652f73dee0d01944b7d8727aacccbcd8c9895410dbaa51c",
+    "initial_probe": [
+      8.000581469796575,
+      7.990555555745733,
+      7.995633877599205
+    ],
+    "reference": null,
+    "source_counts": {
+      "oer": 23,
+      "pdr": 17,
+      "pep": 24
+    },
+    "tensor": "97decd4d366d81563d4d2d9ab73fac4639945ed053fc8d0d822eefd5014d5a56"
+  },
+  "worker": {
+    "arms": {
+      "B": {
+        "draws": [
+          3,
+          3,
+          2
+        ],
+        "final_probe": [
+          4.526861431590073,
+          4.720740505071994,
+          4.470376591503035
+        ],
+        "macro_bpb": 4.572659509388367,
+        "replayed": 0
+      },
+      "C": {
+        "draws": [
+          5,
+          1,
+          2
+        ],
+        "final_probe": [
+          4.476922550633964,
+          4.849065835655358,
+          4.451071535381691
+        ],
+        "macro_bpb": 4.592353307223671,
+        "replayed": 0
+      }
+    },
+    "blocks": 8,
+    "bytes_per_model": 65536,
+    "engine": "worker",
+    "pack": "fixture",
+    "policy_blocks": 16,
+    "profile": "live",
+    "seed": 19
+  }
+}

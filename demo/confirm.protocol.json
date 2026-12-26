@@ -1,0 +1,290 @@
+{
+  "code": "48581a80845efa5679f934284b273d3ee2bef3ae48b1d877b0eacd110d92d481",
+  "data_id": "93a8e47d233e431672381f2ded6774e483af76850407673b8a7f381de132746b",
+  "endpoint": "macro BPB, FP32 final",
+  "engine": {
+    "commons_lab/__init__.py": "8f30f1a21a9ec82bc354b3f506b0c49c022f6174cfbd52284d3322b9530b9ae1",
+    "commons_lab/acquire.py": "a8af7f9c0e623870571992b3f6c4244c1a38334e7ab505a8767c3225b3967736",
+    "commons_lab/analysis.py": "27db4ff1d681ad62ae2c43c319d506985392969199fa1f8b48f84af79875d7df",
+    "commons_lab/checkpoint.py": "15c3d8b7440bb529c78e22e0e5ec1501d8c6ddfbc61fb5eb862d34df06ef1642",
+    "commons_lab/core.py": "fabd30fe7f314691475bd7513eb7c466c2d87a0c014b0093cc83e819371235fc",
+    "commons_lab/estimate.py": "406c93119d71113922eab98e628e98fc20182f0d743c617af6754c1b421fe0f6",
+    "commons_lab/evaluation.py": "e1e710ac966fa68d26b4e67279c30fcd0e392bedc322504459573c5b985da986",
+    "commons_lab/fixtures.py": "c1643fe11578fce132f26b774c5cad8164da44e00c18633c98e92e321f54a190",
+    "commons_lab/grouping.py": "9074470cdd197f0404fe0cdece2e20640d28cd85eba80d85ff0363bb11a0f8d5",
+    "commons_lab/model.py": "8ba438713df67350ffdf44f32d6ce31bc8f7cf21e11addf490cb9d97196ab83b",
+    "commons_lab/policy.py": "e191e3f3b7a4fb31561f21b8d861cc6377a029543131d9b507be1badfa1e10b0",
+    "commons_lab/protocol.py": "665abee17d3e851b06bf8e9c3f9538dcb491eb64ba29f616d6ada083d5f4f836",
+    "commons_lab/readers.py": "69251048d7d65e6d05ec2da154c090d05d285839f9a6c491a4fc8d005e5994d3",
+    "commons_lab/rights.py": "e1aae4a48594a80e264df545bf8ae0fa7bee14c72e1115f6dbd1bbd1ceb1e9e7",
+    "commons_lab/sealed.py": "b5bf0029bcd80db6c71286d4efcbc5cd7cf658a45af025ec93fac958c8cb6c06",
+    "commons_lab/stage.py": "e3ef2065b63e4a9fdd035df7026a2eb71f1950510bf93c6aab9db61bb36b61a3",
+    "commons_lab/suite.py": "0b8d1e81c64ee50e523ade4066f173aa289946e394824a13ae13f4066c66674f",
+    "commons_lab/training.py": "4892f25683b16e807fa61560fadce81e4683cb10dbb9658d8eb3650e7a7a46d4",
+    "commons_lab/verify.py": "6e2cd51787e37e037869917e57b52b323849e8da482b793cda96538b8f52c87d",
+    "commons_lab/windows.py": "802a72b24e962da38b464e8dafb69f259d4b17fd100a5dedcc3972c10f75ae76",
+    "commons_lab/worker.py": "26fe08bb62a2dc0cc385c0f4a17011d72d217938060dd7789d55b5d9e1b3f72a",
+    "configs/sources.json": "638f4fc6e228804f230f60a474dc1171d486bd8efab4c216d8570cc0aa239cc2",
+    "configs/study.json": "aaee45d7333c19fc7f88643c0282bdf2530b6e6c56eaad9cfffeaba0ccf2a048",
+    "requirements.lock": "853ac866f688ef7dc57f0328b56efd74501dc1ddd6b0d225894cde89f0d6a887"
+  },
+  "environment": {
+    "arch": "ARM64",
+    "numpy": "2.4.3",
+    "platform": "Windows",
+    "psutil": "7.2.2",
+    "python": "3.12.10",
+    "torch": "2.11.0"
+  },
+  "identity": "79b294873f6c56aa466fe7878589fb6a3e6f769e17267336ba2d6a0b09017a44",
+  "inputs": {
+    "oer": {
+      "file": "oercommons-0000.json.gz",
+      "id": "oer",
+      "repo": "common-pile/oercommons_filtered",
+      "revision": "506b6159dadcbc0dc67611cea024eedb04232fb2",
+      "sha256": "e1c5fcbd9232183cbbd3d1967f637cc0371fcc6fce3e14d9da7f75ee2c66bec5"
+    },
+    "pdr": {
+      "file": "public-domain-review-0000.json.gz",
+      "id": "pdr",
+      "repo": "common-pile/public_domain_review_filtered",
+      "revision": "efc7f21259d069a27d6ca3655f74fda969f82b01",
+      "sha256": "ea89ec2fbfacfe2e5d014a6ad500597c42f11ad01fe705eb0b6fdc38298b4d3a"
+    },
+    "pep": {
+      "file": "peps-dolma-0000.json.gz",
+      "id": "pep",
+      "repo": "common-pile/python_enhancement_proposals_filtered",
+      "revision": "582170907dd303c207770fceacd38e6abf133edc",
+      "sha256": "4bb61eded5168ac7f0059a92ed242577c67e4fced8c0d019c84bfaca5596c791"
+    }
+  },
+  "limits": {
+    "minutes": 240.0,
+    "working_mib": 2048
+  },
+  "order": [
+    "A-101",
+    "B-101",
+    "C-101",
+    "D-101",
+    "E-101",
+    "F-101",
+    "G-101",
+    "H-101",
+    "D-211",
+    "E-211",
+    "F-211",
+    "G-211",
+    "H-211",
+    "A-211",
+    "B-211",
+    "C-211",
+    "G-307",
+    "H-307",
+    "A-307",
+    "B-307",
+    "C-307",
+    "D-307",
+    "E-307",
+    "F-307",
+    "B-401",
+    "C-401",
+    "D-401",
+    "E-401",
+    "F-401",
+    "G-401",
+    "H-401",
+    "A-401",
+    "E-503",
+    "F-503",
+    "G-503",
+    "H-503",
+    "A-503",
+    "B-503",
+    "C-503",
+    "D-503"
+  ],
+  "panels": "d64c93ae23d4cd800fd8d1b88796166bbdd283254b4c19393c2acf12522632d8",
+  "pilot_changes": "No pilot score tuning. See PROTOCOL.md for engineering history.",
+  "plan": {
+    "bytes_per_run": 1048576,
+    "predicted_bytes": 41943040,
+    "probe_bytes": 15851520,
+    "runs": 40,
+    "updates_per_run": 1024
+  },
+  "primary": "B-C",
+  "profile": "confirm",
+  "rule": {
+    "max_harm": 0.03,
+    "max_time": 1.15,
+    "min_gain": 0.02,
+    "min_wins": 4
+  },
+  "schema": "commons.protocol/1",
+  "settings": {
+    "arms": {
+      "A": [
+        "proportional",
+        "off"
+      ],
+      "B": [
+        "equal",
+        "off"
+      ],
+      "C": [
+        "adaptive",
+        "off"
+      ],
+      "D": [
+        "equal",
+        "uniform"
+      ],
+      "E": [
+        "equal",
+        "priority"
+      ],
+      "F": [
+        "adaptive",
+        "uniform"
+      ],
+      "G": [
+        "adaptive",
+        "priority"
+      ],
+      "H": [
+        "shifted",
+        "off"
+      ]
+    },
+    "domains": [
+      "oer",
+      "pep",
+      "pdr"
+    ],
+    "endpoint": "macro BPB, FP32 final",
+    "grad_clip": 1,
+    "limits": {
+      "minutes": 30,
+      "threads": 2,
+      "working_mib": 2048
+    },
+    "model": {
+      "batch": 8,
+      "dropout": 0,
+      "dtype": "float32",
+      "layers": 1,
+      "params": 80544,
+      "targets": 128,
+      "updates_per_block": 8,
+      "width": 96
+    },
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "lr": 0.003,
+      "weight_decay": 0.01
+    },
+    "panels": {
+      "fixture": {
+        "calibration": 1024,
+        "dev": 2048,
+        "probe": 1024,
+        "test": 4096
+      },
+      "real": {
+        "calibration": 4096,
+        "dev": 32768,
+        "probe": 1024,
+        "test": 65536
+      }
+    },
+    "policy": {
+      "alpha": 0.25,
+      "clip": 0.1,
+      "exploration": 0.2,
+      "penalty": 0.5,
+      "probe_windows": 8,
+      "temperature": 0.02
+    },
+    "primary": "B-C",
+    "profiles": {
+      "confirm": {
+        "data": "real",
+        "seeds": [
+          101,
+          211,
+          307,
+          401,
+          503
+        ],
+        "updates": 1024
+      },
+      "pilot": {
+        "data": "real",
+        "seeds": [
+          19
+        ],
+        "updates": 512
+      },
+      "smoke": {
+        "data": "fixture",
+        "seeds": [
+          7
+        ],
+        "updates": 32
+      }
+    },
+    "quality": {
+      "anchor_window": 128,
+      "boilerplate": 0.4,
+      "jaccard": 0.85,
+      "near_candidates": 64,
+      "shared_span": 512,
+      "shingle": 5,
+      "spam_links": 10
+    },
+    "replay": {
+      "capacity": 256,
+      "ema": 0.25,
+      "replacements": 1,
+      "uniform_mix": 0.2
+    },
+    "rule": {
+      "max_harm": 0.03,
+      "max_time": 1.15,
+      "min_gain": 0.02,
+      "min_wins": 4
+    },
+    "scale": {
+      "layers": 2,
+      "params": 1314880,
+      "width": 320
+    },
+    "secondary": [
+      "A-C",
+      "H-C",
+      "B-G",
+      "B-D",
+      "B-E",
+      "C-F",
+      "C-G",
+      "D-E",
+      "F-G"
+    ],
+    "split": "commons-global-v1",
+    "split_percent": [
+      80,
+      5,
+      5,
+      10
+    ],
+    "version": "commons-1.0"
+  },
+  "split": "5d750de0981409639f5c31047329b686f5981fe9aa1135361843faadca52623b"
+}

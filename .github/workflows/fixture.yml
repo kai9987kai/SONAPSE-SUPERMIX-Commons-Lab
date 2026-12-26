@@ -1,0 +1,38 @@
+name: CPU fixture
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixture:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: CPU build on Linux
+        if: runner.os == 'Linux'
+        run: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.11.0+cpu
+      - name: Install locked 3.12 environment
+        if: matrix.python == '3.12'
+        run: python -m pip install -c requirements.lock -e ".[test]"
+      - name: Install compatible 3.11 environment
+        if: matrix.python == '3.11'
+        run: python -m pip install -c requirements-py311.lock -e ".[test]"
+      - name: Verify the release and recorded source choices
+        run: python tools/verify_source.py
+      - name: Run tests and the synthetic smoke study under the offline guard
+        run: python tools/offline.py --html dist/Fixture-Lab.html

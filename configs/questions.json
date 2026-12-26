@@ -1,0 +1,58 @@
+[
+  [
+    "oer",
+    "0003",
+    "How many seeds go beside Aspenlens003?",
+    "Aspenlens003 seeds",
+    "43 seeds"
+  ],
+  [
+    "oer",
+    "0004",
+    "Which material is used for Clovespindle004?",
+    "Clovespindle004 paper",
+    "paper"
+  ],
+  [
+    "oer",
+    "0006",
+    "What colour is Pineframe006?",
+    "Pineframe006 frame",
+    "blue frame"
+  ],
+  [
+    "pep",
+    "0004",
+    "Which token does Alderlatch004 define?",
+    "Alderlatch004 token",
+    "latch_63"
+  ],
+  [
+    "pep",
+    "0005",
+    "What reading name does Reedframe005 define?",
+    "Reedframe005 token",
+    "frame_74"
+  ],
+  [
+    "pdr",
+    "0003",
+    "Which object stands by the stairs in Alderprism003?",
+    "Alderprism003 gallery",
+    "silver prism"
+  ],
+  [
+    "pdr",
+    "0006",
+    "What colour is the sail in Lakesail006?",
+    "Lakesail006 gallery",
+    "lilac sail"
+  ],
+  [
+    "pdr",
+    "0007",
+    "What object is shown in Finchframe007?",
+    "Finchframe007 gallery",
+    "ochre frame"
+  ]
+]

@@ -1,0 +1,162 @@
+{
+  "version": "commons-1.0",
+  "domains": [
+    "oer",
+    "pep",
+    "pdr"
+  ],
+  "split": "commons-global-v1",
+  "split_percent": [
+    80,
+    5,
+    5,
+    10
+  ],
+  "profiles": {
+    "smoke": {
+      "data": "fixture",
+      "seeds": [
+        7
+      ],
+      "updates": 32
+    },
+    "pilot": {
+      "data": "real",
+      "seeds": [
+        19
+      ],
+      "updates": 512
+    },
+    "confirm": {
+      "data": "real",
+      "seeds": [
+        101,
+        211,
+        307,
+        401,
+        503
+      ],
+      "updates": 1024
+    }
+  },
+  "arms": {
+    "A": [
+      "proportional",
+      "off"
+    ],
+    "B": [
+      "equal",
+      "off"
+    ],
+    "C": [
+      "adaptive",
+      "off"
+    ],
+    "D": [
+      "equal",
+      "uniform"
+    ],
+    "E": [
+      "equal",
+      "priority"
+    ],
+    "F": [
+      "adaptive",
+      "uniform"
+    ],
+    "G": [
+      "adaptive",
+      "priority"
+    ],
+    "H": [
+      "shifted",
+      "off"
+    ]
+  },
+  "model": {
+    "width": 96,
+    "layers": 1,
+    "params": 80544,
+    "targets": 128,
+    "batch": 8,
+    "updates_per_block": 8,
+    "dropout": 0,
+    "dtype": "float32"
+  },
+  "scale": {
+    "width": 320,
+    "layers": 2,
+    "params": 1314880
+  },
+  "optimizer": {
+    "lr": 0.003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8,
+    "weight_decay": 0.01
+  },
+  "grad_clip": 1,
+  "policy": {
+    "alpha": 0.25,
+    "temperature": 0.02,
+    "exploration": 0.2,
+    "clip": 0.1,
+    "penalty": 0.5,
+    "probe_windows": 8
+  },
+  "replay": {
+    "capacity": 256,
+    "ema": 0.25,
+    "uniform_mix": 0.2,
+    "replacements": 1
+  },
+  "panels": {
+    "fixture": {
+      "probe": 1024,
+      "dev": 2048,
+      "test": 4096,
+      "calibration": 1024
+    },
+    "real": {
+      "probe": 1024,
+      "dev": 32768,
+      "test": 65536,
+      "calibration": 4096
+    }
+  },
+  "primary": "B-C",
+  "secondary": [
+    "A-C",
+    "H-C",
+    "B-G",
+    "B-D",
+    "B-E",
+    "C-F",
+    "C-G",
+    "D-E",
+    "F-G"
+  ],
+  "endpoint": "macro BPB, FP32 final",
+  "rule": {
+    "min_gain": 0.02,
+    "min_wins": 4,
+    "max_harm": 0.03,
+    "max_time": 1.15
+  },
+  "limits": {
+    "threads": 2,
+    "minutes": 30,
+    "working_mib": 2048
+  },
+  "quality": {
+    "jaccard": 0.85,
+    "shingle": 5,
+    "boilerplate": 0.4,
+    "spam_links": 10,
+    "near_candidates": 64,
+    "shared_span": 512,
+    "anchor_window": 128
+  }
+}

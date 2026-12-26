@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none';">
+<title>Commons Lab · SONAPSE × SUPERMIX</title>
+<style>{{style.css}}
+{{live.css}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to results</a>
+<header>
+  <div class="shell mast flex">
+    <div class="brand flex"><svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#12362e"/><path d="M9 14h8l6 12h8M9 26h8l6-12h8" fill="none" stroke="#bcf578" stroke-width="3.4" stroke-linecap="round"/><circle cx="29" cy="14" r="3" fill="white"/></svg><div>Commons Lab<small>SONAPSE × SUPERMIX</small></div></div>
+    <div id="studyToolbar" class="flex actions"><span id="badge" class="badge">Fixture · software check</span>
+      <label class="visually" for="dataset">Experiment</label><select id="dataset"></select>
+      <button id="openRun">Import run <span aria-hidden="true">↗</span></button>
+      <input id="runFile" type="file" hidden accept=".json">
+    </div>
+    <div id="liveToolbar" hidden><span id="liveKind"></span><span id="liveIndicator" class="badge" role="status">Loading</span></div>
+  </div>
+  <nav aria-label="Lab views" class="shell" id="nav"></nav>
+</header>
+<div role="status" id="notice" hidden></div>
+<main id="main" class="shell" tabindex="-1"><p>Checking local evidence…</p></main>
+<footer class="shell flex"><span>COMMONS / 01</span><span id="modeFooter">Offline · recorded runs · CPU reference</span></footer>
+<script type="application/json" id="assets">{{payload}}</script>
+<script>{{runtime.js}}</script>
+<script id="live-worker" type="text/plain">{{learn.js}}</script>
+<script>{{live.js}}</script>
+<script>{{app.js}}</script>
+</body></html>

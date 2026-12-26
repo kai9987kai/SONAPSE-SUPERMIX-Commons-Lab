@@ -1,0 +1,578 @@
+/* Live lessons use the same controls and palette as the recorded lab. */
+[hidden] {
+  display: none !important;
+}
+#liveToolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+#liveIndicator {
+  position: static;
+  max-width: unset;
+  white-space: nowrap;
+}
+#liveIndicator.running {
+  background: #dff9c4;
+  color: #15563c;
+}
+#liveIndicator.paused,
+#liveIndicator.pausing {
+  background: #ffeed1;
+  color: #8d4a13;
+}
+#liveIndicator.error,
+#liveError {
+  background: #ffe9df;
+  color: #792717;
+}
+#liveIndicator.complete {
+  background: #e8ebfc;
+  color: #35408b;
+}
+#liveIndicator.running:before,
+nav .isTraining:before {
+  animation: pulse 1.8s infinite ease-in-out;
+}
+nav .isTraining:before {
+  display: inline-block;
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: #13865d;
+  border-radius: 100%;
+  margin: 0 7px 1px 0;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+#liveError {
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+#liveRoot .primary {
+  background: #115947;
+}
+#liveRoot button:disabled {
+  cursor: default;
+}
+.liveTop {
+  margin-bottom: 17px;
+  align-items: center;
+}
+.liveTop .eyebrow {
+  margin-bottom: 4px;
+}
+.liveTop p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+.sessionControls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#liveToggle {
+  min-width: 121px;
+}
+#liveForm {
+  margin-bottom: 19px;
+}
+#liveForm .controls {
+  margin-bottom: 10px;
+}
+#liveForm .field:not(.grow) {
+  max-width: 125px;
+}
+#liveForm .liveCheck {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  gap: 6px;
+  min-height: 40px;
+}
+#livePair {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+}
+.liveProgress .flex {
+  margin-bottom: 7px;
+  gap: 5px 14px;
+  font-size: 13px;
+}
+#liveCounter {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+#liveBar {
+  height: 6px;
+  width: 100%;
+  display: block;
+  border: none;
+  appearance: none;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #dce5db;
+  accent-color: var(--green);
+}
+#liveBar::-webkit-progress-bar {
+  background: #dce5db;
+}
+#liveBar::-webkit-progress-value {
+  background: var(--green);
+  transition: width 0.18s;
+}
+#liveBar::-moz-progress-bar {
+  background: var(--green);
+}
+.liveStage {
+  grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.3fr);
+  align-items: stretch;
+  margin-top: 19px;
+}
+#livePick {
+  background: linear-gradient(125deg, #103b33, #0d4035);
+  padding: 26px 28px;
+  gap: 22px;
+  justify-content: space-between;
+}
+#livePick .label {
+  color: #cbdfce;
+  letter-spacing: 1.8px;
+}
+.pickTitle,
+#livePick h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  color: var(--lime);
+  letter-spacing: -0.9px;
+  font-weight: 650;
+  margin-top: 5px;
+  line-height: 1.15;
+}
+.pickOdds {
+  display: grid;
+  gap: 13px;
+}
+.pickOdds > div {
+  display: grid;
+  gap: 12px;
+  align-items: center;
+  grid-template-columns: 38px minmax(0, 1fr) 65px;
+  font-size: 14px;
+  color: #e4f3ec;
+  font-weight: 550;
+}
+.pickOdds b {
+  text-align: right;
+  font-size: 17px;
+  font-weight: 620;
+}
+.pickOdds .picked {
+  color: var(--lime);
+  font-weight: 750;
+}
+.oddsBack {
+  width: 100%;
+  height: 10px;
+  background: #ffffff1c;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.oddsBack i {
+  display: block;
+  height: 100%;
+  background: #97b9ad;
+  border-radius: 3px;
+}
+.picked .oddsBack i {
+  background: var(--lime);
+}
+.pickWhy {
+  font-size: 15px;
+  line-height: 1.54;
+  min-height: 4.6em;
+}
+.drawScale {
+  display: flex;
+  margin: 18px 0 12px;
+  position: relative;
+  font-size: 11px;
+  font-weight: 680;
+}
+.drawScale span {
+  overflow: hidden;
+  text-align: center;
+  line-height: 24px;
+  color: #102e25;
+  background: #8ad5bd;
+  border-right: 2px solid #0e3d33;
+}
+.drawScale span:nth-child(2) {
+  background: #b3bcff;
+}
+.drawScale span:nth-child(3) {
+  background: #f0b996;
+  border: 0;
+}
+.drawScale i {
+  width: 3px;
+  position: absolute;
+  height: 36px;
+  top: -6px;
+  transform: translateX(-50%);
+  background: white;
+  box-shadow: 0 1px 0 1px #1a2f3359;
+}
+.drawScale i::before {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  left: -2px;
+  top: -1px;
+  background: white;
+  transform: rotate(45deg);
+}
+.drawCaption,
+.liveWarm {
+  color: #dcf0e5;
+  font-size: 13px;
+}
+.liveWarm > div {
+  border-top: 1px solid #ffffff29;
+  padding: 9px 0;
+  font-size: 15px;
+}
+.liveWarm b {
+  color: var(--lime);
+  font-size: 12px;
+  margin-right: 15px;
+}
+.livePlot {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#liveMetric {
+  font-size: 13px;
+  min-height: 34px;
+  padding: 6px 8px;
+}
+.reading {
+  display: flex;
+  gap: 8px 24px;
+  align-items: center;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.reading strong {
+  font-size: 31px;
+  font-weight: 670;
+  color: var(--ink);
+  letter-spacing: -1px;
+  line-height: 1.35;
+}
+.reading small,
+.reading b,
+.probeTiles strong {
+  display: block;
+}
+.reading b {
+  font-size: 16px;
+}
+.livePlot figure {
+  margin-top: 5px;
+}
+.livePlot svg {
+  max-height: 185px;
+}
+.livePlot figcaption {
+  font-size: 12px;
+  margin: 4px 0 9px;
+}
+.probeTiles,
+.historyStats {
+  display: flex;
+  gap: 10px;
+}
+.probeTiles {
+  margin-top: 13px;
+}
+.probeTiles > div {
+  background: #f2f6f2;
+  border-radius: 8px;
+  border-top: 3px solid #006b58;
+  flex: 1;
+  padding: 9px 12px;
+}
+.probeTiles > div:nth-child(2) {
+  border-color: #5354b0;
+}
+.probeTiles > div:nth-child(3) {
+  border-color: #b4521c;
+}
+.probeTiles small,
+.probeTiles span {
+  font-size: 12px;
+}
+.probeTiles strong {
+  font-size: 19px;
+  line-height: 1.3;
+}
+#liveRoot .good {
+  color: #136c47;
+}
+#liveRoot .bad {
+  color: #a33e20;
+}
+#liveCounts i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+}
+.liveTrack {
+  display: flex;
+  gap: 1px;
+  background: #edf1ec;
+  height: 22px;
+  cursor: crosshair;
+  margin: 16px 0 11px;
+}
+.liveTrack span {
+  flex: 1;
+  min-width: 0;
+}
+.liveTrack .pointed {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+  z-index: 1;
+}
+.liveInspect {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+#liveAt {
+  font-family: inherit;
+  font-weight: 650;
+  min-width: 110px;
+}
+#liveCursor {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  accent-color: var(--green);
+  padding: 4px 0;
+}
+#liveFollow {
+  min-width: 136px;
+  font-size: 13px;
+  min-height: 33px;
+  padding: 6px 12px;
+}
+.historyStats {
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+.historyStats > div {
+  flex: 1 1 130px;
+}
+.historyStats b {
+  display: block;
+  font-size: 16px;
+}
+#liveMatrix .scroll {
+  margin: 13px 0;
+}
+.whyTable {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.whyTable td,
+.whyTable th {
+  padding: 10px 6px;
+}
+.whyTable th small {
+  font-size: 11px;
+}
+.whyTable .highlight th {
+  background: var(--green);
+  color: white;
+}
+.whyTable .highlight small {
+  color: white;
+}
+#liveRoot details summary {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--green);
+  cursor: pointer;
+}
+#liveRoot details[open] summary,
+#liveReplays p {
+  margin-bottom: 10px;
+}
+#liveRoot details p {
+  font-size: 14px;
+}
+.generatedLive {
+  border-radius: 9px;
+  background: #f3f6f1;
+  min-height: 78px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font:
+    16px/1.65 Consolas,
+    monospace;
+  padding: 15px;
+  margin-bottom: 8px;
+}
+.generatedLive strong {
+  color: #116341;
+}
+#liveRecord code {
+  font-size: 12px;
+}
+#liveRecord p {
+  margin: 9px 0 4px;
+}
+@media (max-width: 980px) {
+  .liveStage {
+    grid-template-columns: 1fr 1.2fr;
+  }
+  #livePick {
+    padding: 19px;
+  }
+  .reading {
+    gap: 10px;
+  }
+  .probeTiles > div {
+    padding: 8px;
+  }
+}
+@media (max-width: 800px) {
+  .liveStage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .liveTop .sessionControls {
+    width: 100%;
+  }
+  #livePick {
+    gap: 17px;
+  }
+  .pickWhy {
+    min-height: 0;
+  }
+}
+@media (max-width: 560px) {
+  #liveKind {
+    display: none;
+  }
+  #liveRoot .sessionControls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  #liveRoot #livePace {
+    width: 100%;
+  }
+  #liveRoot .liveTop p,
+  #liveCounter {
+    font-size: 12px;
+  }
+  #liveForm .field:not(.grow) {
+    max-width: none;
+  }
+  #liveForm .grow,
+  #liveForm .liveCheck {
+    flex-basis: 100%;
+  }
+  #liveForm .controls > button {
+    flex: 1;
+  }
+  .livePlot .flex {
+    gap: 6px;
+  }
+  .livePlot h2 {
+    font-size: 17px;
+  }
+  #liveMetric {
+    max-width: 50%;
+    font-size: 12px;
+  }
+  .reading strong {
+    font-size: 23px;
+  }
+  .reading div {
+    font-size: 11px;
+  }
+  .reading small,
+  .probeTiles small,
+  .probeTiles span {
+    font-size: 11px;
+  }
+  .reading b {
+    font-size: 14px;
+  }
+  .reading {
+    justify-content: space-between;
+  }
+  .probeTiles strong {
+    font-size: 17px;
+  }
+  .probeTiles {
+    gap: 6px;
+  }
+  .probeTiles > div {
+    padding: 5px 7px;
+  }
+  #livePick {
+    padding: 19px;
+  }
+  .pickWhy {
+    font-size: 14px;
+  }
+  .drawCaption {
+    font-size: 12px;
+  }
+  .liveInspect {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  #liveCursor {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  #liveGraph text {
+    font-size: 13px;
+  }
+  .whyTable {
+    font-size: 11px;
+  }
+  .whyTable td,
+  .whyTable th {
+    padding: 8px 3px;
+  }
+  .whyTable th {
+    font-size: 11px;
+  }
+  .whyTable th small {
+    display: block;
+  }
+  .liveTrack {
+    gap: 0;
+  }
+}
